@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <main class="card">
+        <h1><span class="sun">☀️</span> {{title}}</h1>
+
+        <form id="form1">
+            <input type="text" id="address" placeholder="Enter country name" autocomplete="off">
+            <button type="submit" id="btn">Get Weather</button>
+        </form>
+
+        <p id="error" class="error"></p>
+
+        <section id="result" class="result hidden">
+            <div class="item"><span>📍 Country</span><strong id="country"></strong></div>
+            <div class="item"><span>🧭 Latitude</span><strong id="latitude"></strong></div>
+            <div class="item"><span>🧭 Longitude</span><strong id="longitude"></strong></div>
+            <div class="item"><span>🌡️ Temperature</span><strong id="temp"></strong></div>
+            <div class="item"><span>⛅ Condition</span><strong id="condition"></strong></div>
+        </section>
+    </main>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
